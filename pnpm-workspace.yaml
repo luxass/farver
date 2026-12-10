@@ -21,10 +21,10 @@ catalogs:
     typescript: 7.0.2
 
   testing:
-    "@vitest/browser-playwright": 5.1.1
-    "@vitest/coverage-v8": 5.1.1
+    "@vitest/browser-playwright": 5.1.2
+    "@vitest/coverage-v8": 5.1.2
     playwright: 1.65.1
-    vitest: 5.1.1
+    vitest: 5.1.2
 
   types:
     "@types/bun": 1.4.5
