@@ -15,15 +15,15 @@ catalogs:
   dev:
     oxfmt: 0.72.0
     oxlint: 1.87.0
-    oxlint-tsgolint: 7.0.2008
+    oxlint-tsgolint: 7.0.2009
     publint: 0.3.25
-    tsdown: 0.23.7
+    tsdown: 0.23.8
     typescript: 7.0.2
 
   testing:
     "@vitest/browser-playwright": 5.1.1
     "@vitest/coverage-v8": 5.1.1
-    playwright: 1.65.1
+    playwright: 1.65.2
     vitest: 5.1.1
 
   types:
